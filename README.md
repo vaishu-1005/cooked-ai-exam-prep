@@ -11,11 +11,11 @@ Students have long notes and videos but little time before exams. They need quic
 Students from Class 10 to college, and teachers who run classes.
 
 ## Planned Features
-- Upload notes, PDFs or a YouTube link
-- AI-generated detailed and quick revision notes
-- Flashcards
-- Practice tests with AI marking
-- Teacher and class features
+- Upload notes or PDFs (first priority).
+- AI-generated flashcards (first priority).
+- AI-generated detailed and quick revision notes.
+- Practice tests with AI marking.
+- Later, if time allows: YouTube links and teacher/class features.
 
 ## Tech Stack
 - Frontend: Next.js, React, Tailwind CSS
